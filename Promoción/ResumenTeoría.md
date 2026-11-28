@@ -75,7 +75,7 @@
 
 ## Conceptos de comunicación
 
-* **Requerimientos o requisitios:**
+* **Requerimientos o requisitos:**
     * Condición o capacidad que necesita el usuario para resolver un problema o alcanzar un objetivo.
     * Condición o capacidad que debe satisfacer o poseer un sistema o una componente de un sistema para satisfacer un contrato, un estándar, una especificación u otro documento formalmente impuesto.
     * Representación documentada de una condición o capacidad como en las definiciones anteriores.
@@ -103,4 +103,78 @@
     * Puntos de vista del marketing y otros que generan requerimientos sobre las características del sistema.
 
 # Elicitación de requerimientos
+
+## Conceptos generales
+
+* Es el proceso de obtener todos los requerimientos que el cliente tiene para el producto desarrollado.
+* Es una actividad principalmente de carácter social
+* Los problemas de la comunicación dificultan el proceso. Algunos ejemplos son:
+    * Dificultad para expresar claramente las necesidades.
+    * No ser conscientes de sus propias necesidades.
+    * No entender cómo la tecnología puede ayudar.
+    * Miedo a parecer incompetentes por ignorancia tecnológica.
+    * No tomar decisiones por no poder prever las  consecuencias, no entender las alternativas o no tener una visión global.
+    * Cultura y vocabulario diferentes.
+    * Intereses distintos en el sistema a desarrollar.
+    * Medios de comunicación inadecuados (diagramas que no entienden los clientes y usuarios).
+    * Conflictos personales o políticos.
+
+## Métodos de elicitación
+
+### Métodos discretos
+
+* **Ejemplos**
+    * Muestreo de la documentación, formularios y datos ya existentes: incluye cosas como el organigrama, la web actual, el sistema anterior, un documento con los planes a futuro, etc. 
+    * Investigación y visitas al lugar: investigar el dominio y buscar soluciones a problemas similares en otra organización.
+    * Observación del ambiente de trabajo. Las personas no deberían saber que están siendo observadas para que no cambien su comportamiento
+* **Ventaja:** no invaden a las personas
+* **Desventaja:** al no interactuar con las personas, no se les puede sacar información. Por eso estos métodos no alcanzan por sí solos, y se deben combinar con métodos interactivos. 
+
+### Métodos interactivos
+
+* La base de estos métodos es hablar con las personas en la organización y escuchar para comprender.
+* Ejemplos
+    * Cuestionarios
+    * Entrevistas
+    * Planificación conjunta de requerimientos (JRP o JAD)
+    * Lluvia de ideas (*brainstorming*).
+
+#### Cuestionarios
+
+* Es un documento que permite al analista recabar información y opiniones de los encuestados.
+* Sirve para:
+    * Recolectar hechos de un gran número de personas.
+    * Detectar un sentimiento generalizado.
+    * Detectar problemas entre usuarios.
+    * Cuantificar respuestas.
+* **Ventajas**:
+    * Respuesta rápida
+    * Económicos
+    * Anónimos
+    * Estructurados de fácil análisis
+* **Desventajas**:
+    * Número bajo de respuestas
+    * Pueden no responder a todas las preguntas
+    * Preguntas rígidas
+    * No se puede realizar un análisis de lenguaje corporal
+    * No se pueden aclarar respuestas incompletas
+    * Son difíciles de preparar
+* Tipos de preguntas:
+    * **Abiertas**: dejan una caja en blanco de texto como posible respuesta. Ejemplo: *Describa los problemas que experimenta en la actualidad con los informes de las salidas*
+    * **Cerradas**: limitan las posibles respuestas (preguntas de SI/NO o múltiple choice).
+    * Comparación de tipos de preguntas:
+| ----------------------       | **Abiertas** | **Cerradas** |
+| ---------------------------- | ------------ | ------------ |
+| **Velocidad de conclusión**  | Lenta        | Rápida       |
+| **Naturaleza exploratoria**  | Alta         | Poca         |
+| **Amplitud y profundidad**   | Alta         | Poca         |
+| **Facilidad de preparación** | Fácil        | Difícil      |
+| **Facilidad de Análisis**    | Difícil      | Fácil        |
+* ¿Cuándo usar cuestionarios?
+    * Las personas están dispersas geográficamente
+    * Diferentes oficinas o ciudades
+    * Muchas  personas involucradas 
+    * Queremos obtener opiniones generales 
+    * Queremos identificar problemas generales
+
 
