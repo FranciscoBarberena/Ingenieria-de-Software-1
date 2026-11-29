@@ -406,3 +406,89 @@
 
 # Casos de Uso
 
+* Modelan requerimientos funcionales.
+
+## Beneficios
+
+* Descompone el alcance del sistema en piezas más manejables.
+* Medio de comunicación con los usuarios.
+* Utiliza lenguaje común y fácil de entender por las partes.
+* Permite estimar el alcance del proyecto y el esfuerzo a realizar.
+* Define una línea base para la definición de los planes de prueba.
+* Define una línea base para toda la documentación del sistema.
+* Proporciona una herramienta para el seguimiento de los requisitos.
+
+## Componentes
+
+* Tiene un diagrama gráfico y una narración (escenarios), que describe la interacción entre el actor y el sistema
+
+### Diagrama
+
+* Actores:
+    * Inician los CU
+    * Representa un papel desempeñado por un usuario que interactúa con el sistema (rol)
+    * Puede ser una persona, sistema externo o dispositivo externo que dispare un evento (sensor, reloj).
+* Relaciones:
+    * Asociaciones: relación entre un actor y un CU en el que interactúan entre sí
+    * Extends: un CU extensión es aquel que es iniciado por otro CU.
+    * Uses: cuando 2 casos de uso tienen una parte en común, esa parte se extrae como un nuevo CU. Los 2 originales "usan" el extraído
+    * Herencia: relación entre 2 actores que hace que uno herede las funcionalidades (CU con los que interactúa) del otro
+
+## Proceso de modelado
+
+* Identificar los actores
+* Identificar los CU
+* Construir el diagrama
+* Realizar los escenarios
+
+## Características
+
+* Debe representar una funcionalidad concreta.
+* Debe haber más de un paso por CU.
+* Solo se usan condicionales para excepciones.
+* Las precondiciones nunca se ponen como pasos, ni siquiera en los cursos alternos.
+* Los uses deben ser accedidos por al menos 2 CU.
+
+# Diagrama de transición de estados
+
+## Máquinas de estado finito
+
+* Describe al sistema como un conjunto de estados donde el sistema reacciona a ciertos eventos posibles (externos o internos).
+* Se puede definir como un 5-tupla (S,Σ,T,s,A)
+    * Σ: alfabeto
+    * S: conjunto de estados
+    * T: transiciones
+    * s: estado inicial
+    * A: estados finales
+
+## Construcción de un DTE
+
+* Identificar los estados
+* Si hay un estado complejo, explotarlo
+* Identificar el estado inicial, y de ahí los eventos a otros estados
+* Identificar condiciones y acciones de los eventos
+* Verificar **consistencia**
+    * Se han definido todos los estados
+    * Se pueden alcanzar todos los estados
+    * Se puede salir de todos los estados
+    * En cada estado, el sistema responde a todas las condiciones posibles (normales y anormales)
+
+## Ventajas
+
+* Mejora la comprensión de cómo el sistema reacciona a estímulos
+* Previene errores. En la etapa de diseño, ayuda a encontrar fallos de lógica y caminos que no deberían existir
+* Valida el diseño confirmando que todos los requisitos estén cubiertos y sean coherentes
+* Proporciona un plan para casos de prueba, que serían las transiciones de un estado a otro.
+
+## Desventajas
+
+* Pueden escalar rápidamente y hacerse complejos.
+* Con un DTE se modela un único objeto o componente. Para modelar un sistema entero, se necesitan muchos DTE
+* No modela la concurrencia
+
+## ¿Cuándo usar DTE?
+
+* **Sistemas de tiempo real:** cuando el software está impulsado por eventos externos, como un sistema de control para una máquina o un dispositivo.
+* **Modelado del comportamiento de la interfaz de usuario:** para aplicaciones con interfaces de usuario complejas, un DTE puede mostrar cómo la pantalla o un componente de la interfaz cambia en respuesta a las acciones del usuario.
+* **Sistemas con un número finito de estados:** cuando el componente de software puede estar en un número limitado de estados bien definidos (por ejemplo, una válvula que puede estar "abierta" o "cerrada").
+* **Diseño de algoritmos de control:** en el diseño de software para sistemas de control, donde el estado actual del sistema determina su próximo comportamiento.
