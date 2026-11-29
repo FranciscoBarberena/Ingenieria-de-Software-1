@@ -270,7 +270,7 @@
 * Propiedades de los requerimientos:
     * **Necesario**: su omisión provoca una deficiencia
     * **Conciso**: fácil de leer y entender
-    * **Completo**: no necesita ampliarse
+    * **Completo**: no necesita ampliarse (atómico)
     * **Consistente**: no contradictorio con otro requisito
     * **Verificable**: puede testearse a través de pruebas
 * Existe un documento que reúne todos los requerimientos (SRS)
@@ -288,10 +288,121 @@
 * Se describe el sistema a través de las entidades u objetos, sus atributos y sus relaciones con otros. No describe cómo las relaciones cambian con el tiempo. 
 * Cuando el tiempo no es un factor mayor en la operación del sistema, es una descripción útil y adecuada.
 
-### Dinámicas
+### Dinámicas 
 
 * Se considera un sistema en función de los cambios que ocurren a lo largo del tiempo.
 * Se considera que el sistema está en un estado particular hasta que un estímulo lo obliga a cambiar su estado.
-* Ejemplos: Redes de Petri, DTE, tablas de decisión.
+* **Ejemplos**: Redes de Petri, DTE, tablas de decisión.
 
-  
+# Requerimientos
+
+## Tipos de requerimientos
+
+### Requerimientos funcionales
+
+* Describen una interacción entre el sistema y su ambiente. Cómo debe comportarse el sistema ante determinado estímulo.
+* Describen lo que el sistema debe hacer, o incluso cómo NO debe comportarse.
+* Describen con detalle la funcionalidad de este.
+* Son independientes de la implementación de la solución.
+* Se pueden expresar de distintas formas.
+
+### Requerimientos no funcionales
+
+* Describen una restricción sobre el sistema que limita nuestras elecciones en la construcción de una solución al problema.
+* Pueden ser:
+    * Requerimientos del producto (usabilidad, eficiencia, rendimiento, espacio, fiabilidad, portabilidad)
+    * Requerimientos organizacionales (entrega, implementación, estándares)
+    * Requerimientos externos (leyes, ética, seguridad, privacidad)
+* Se pueden expresar de forma comprobable o de forma general. Cada requerimiento no funcional se puede asociar a una medida cuantificable (ej: eficiencia → transacciones/segundo)
+
+## Ingeniería de requerimientos
+
+* Es el proceso por el cual se transforman los requisitos del cliente obtenidos en la elicitación a una documento de especificación (SRS).
+* La especificación debe ser:
+    * Precisa
+    * No ambigua
+    * Consistente
+    * Completa
+* Teóricamente es un proceso secuencial, pero en la práctica es un proceso iterativo donde las actividades se entrelazan (espiral)
+
+### Estudio de viabilidad
+
+* Es el primer paso de la ingeniería de requerimientos
+* Consiste en, basándose en una descripción del sistema, concluir si conviene realizarlo o no.
+* Revisa si:
+    * El sistema contribuye a los objetivos de la organización
+    * El sistema se puede implementar con la tecnología disponible
+    * El sistema se puede implementar con las restricciones de costo y tiempo
+    * El sistema se puede integrar con los otros de la organización
+* Se hace un informe con la respuesta final sobre si se debe continuar el desarrollo o no.
+
+### Verificación y validación de requerimientos
+
+* **Verificación**: se evalúa si el software cumple con los detallado en la especificación de requerimientos
+* **Validación**: se evalúa si el software cumple con lo que realmente quiere el cliente, ya que quizás hubo un error en la elicitación o especificación. Requiere la participación activa del cliente.
+* No alcanza con solo validar al final del desarrollo. Mientras más tarde se detectan errores, más cuesta corregirlos. Incluso se puede validar en la etapa de especificación, antes de comenzar a escribir el código.
+* Técnicas de validación
+    * **Informales**: Los desarrolladores deben tratar los requerimientos con tantos stakeholders como sea posible.
+    * **Formales**: El equipo de desarrollo debe conducir al cliente, explicándole las implicaciones de cada requerimiento.
+    * Se pueden construir prototipos y casos de prueba
+
+# Historias de Usuario
+
+* Una historia de usuario es una descripción corta y simple de un requerimiento funcional de un sistema, que se escribe en lenguaje común del usuario y desde su perspectiva.
+* Se usan en metodologías ágiles
+
+## Características
+
+* Independientes entre sí
+* Negociables
+* Valoradas por los clientes y usuarios
+* Estimables en tiempo
+    * Debería ser entre 10 horas y 2 semanas. Si es más largo, debería considerarse su división.
+* Pequeñas ---> Debería poder escribirse en un post-it
+* Verificables
+
+## Criterios de aceptación
+
+* Los criterios de aceptación son los criterios mediante los cuales se puede determinar si el trabajo de una HU está realizado o no.
+* Deberían escribirlos los clientes
+* Si hay más de 4, se debe considerar su división
+
+## Ventajas
+
+* Cada HU se puede implementar en poco tiempo
+* Necesitan poco mantenimiento
+* Mantienen una relación cercana con el cliente
+* Permite dividir el proyecto en pequeñas entregas
+* Permite estimar el esfuerzo del desarrollo
+* Son fáciles de cambiar si los requisitos cambian
+
+## Limitaciones
+
+* Sin criterios de aceptación pueden quedar abiertas a distintas interpretaciones, haciendo difícil utilizarlas como base para un contrato.
+* Se requiere un contacto permanente con el cliente
+* Difíciles de escalar para grandes proyectos
+* Requieren desarrolladores competentes.
+
+## Épicas
+
+* Se denomina Épica a un conjunto de Historias de Usuario que se agrupan por algún denominador común.
+* Es un objetivo al que nos aproximamos y que esperamos alcanzar algún día. No es una funcionalidad por sí misma
+
+### Características de las épicas
+
+* Las épicas suelen abarcar varios equipos de desarrollo.
+* Una épica sirve para estructurar los temas e iniciativas (objetivos).
+* Los clientes determinan si eliminan o añaden historias dentro de cada épica.
+* Las épicas también sirven para dar flexibilidad y agilidad al proyecto.
+
+# Redes de Petri
+
+* Se usan para modelar sistemas con alta concurrencia y paralelismo (sistemas en tiempo real).
+* Utiliza conceptos como
+    * Sincronización: Para que varios procesos colaboren en la solución de un problema es necesario que compartan información y recursos, pero esto debe ser controlado para asegurar la integridad y correcta operación del sistema.
+    * Paralelismo (múltiples líneas de producción que trabajan a la vez)
+    * Exclusión mutua
+    * Condición de bloqueo (**deadlock**). Se deben evitar.
+
+# Casos de Uso
+
