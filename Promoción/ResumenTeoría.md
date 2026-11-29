@@ -94,13 +94,6 @@
     * **Interactuadores:** representan a las personas u otros sistemas que interactúan directamente con el sistema. Pueden influir en los requerimientos del sistema de algún modo.
     * **Indirecto:** representan a los stakeholders que no utilizan el sistema ellos mismos pero que influyen en los requerimientos de algún modo.
     * **Dominio:** representan las características y restricciones del dominio que influyen en los requerimientos del sistema.
-* Puntos de vista específicos de los stakeholders
-    * Los proveedores y receptores de servicios al/del sistema.
-    * Los sistemas que deben interactuar.
-    * Las regulaciones y estándares a aplicar.
-    * Las fuentes de requerimientos.
-    * Los puntos de vista de las personas que lo van a desarrollar, administrar y mantener.
-    * Puntos de vista del marketing y otros que generan requerimientos sobre las características del sistema.
 
 # Elicitación de requerimientos
 
@@ -125,8 +118,10 @@
 
 * **Ejemplos**
     * Muestreo de la documentación, formularios y datos ya existentes: incluye cosas como el organigrama, la web actual, el sistema anterior, un documento con los planes a futuro, etc. 
-    * Investigación y visitas al lugar: investigar el dominio y buscar soluciones a problemas similares en otra organización.
+    * Investigación y visitas al lugar: investigar el dominio y buscar soluciones a problemas similares en otra organización o en internet.
     * Observación del ambiente de trabajo. Las personas no deberían saber que están siendo observadas para que no cambien su comportamiento
+        * **Ventajas**: datos confiables, el analista puede ver exactamente lo que se hace, análisis de disposiciones físicas del lugar, económica
+        * **Desventajas**: la gente se siente incómoda siendo observada, algunas actividades pueden realizarse en horarios incómodos, las tareas pueden sufrir interrupciones. 
 * **Ventaja:** no invaden a las personas
 * **Desventaja:** al no interactuar con las personas, no se les puede sacar información. Por eso estos métodos no alcanzan por sí solos, y se deben combinar con métodos interactivos. 
 
@@ -139,7 +134,9 @@
     * Planificación conjunta de requerimientos (JRP o JAD)
     * Lluvia de ideas (*brainstorming*).
 
-#### Cuestionarios
+## Ejemplos de métodos interactivos
+
+### Cuestionarios
 
 * Es un documento que permite al analista recabar información y opiniones de los encuestados.
 * Sirve para:
@@ -172,9 +169,129 @@
 | **Facilidad de Análisis**    | Difícil      | Fácil        |
 * ¿Cuándo usar cuestionarios?
     * Las personas están dispersas geográficamente
-    * Diferentes oficinas o ciudades
-    * Muchas  personas involucradas 
-    * Queremos obtener opiniones generales 
-    * Queremos identificar problemas generales
+    * Muchas personas involucradas 
+    * Queremos obtener opiniones y problemas generales
+* Tipo de información obtenida:
+    * **Actitud**: lo que las personas dicen que creen.
+    * **Creencias**: lo que las personas creen de verdad.
+    * **Comportamiento**: lo que realmente hacen.
+    * **Características** de las personas o cosas.
 
+### Entrevistas
 
+* **Ventajas**
+    * El entrevistado se siente incluido en el proyecto.
+    * Es posible obtener feedback del entrevistado
+    * Es posible adaptar las preguntas de acuerdo al entrevistado
+    * Se obtiene información no verbal a través del lenguaje corporal del entrevistado
+* **Desventajas**
+    * Costosas en tiempo y recursos humanos
+    * Requieren una alta habilidad del entrevistador
+    * No aplicable a distancia*
+        * `* en tiempos modernos ya no es tan así`
+
+### Tipos de preguntas
+
+* **Abiertas**: permite al entrevistado responder de cualquier manera
+* **Cerradas**: las respuestas posibles son directas, cortas o de selección específica.
+* **Sondeo**: permite obtener más detalles sobre un tema puntual "Podrías dar detalles sobre...?"
+
+### Tipos de entrevistas
+
+#### Según su estructura
+
+* Estructuradas (cerradas):
+    * El encuestador tiene un conjunto específico de preguntas para hacerle al entrevistado.
+    * Se dirige al usuario sobre un requerimiento puntual.
+    * No permite adquirir un amplio conocimiento del dominio.
+* No estructuradas (abiertas):
+    * El encuestador lleva a un tema en general.
+    * Sin preparación de preguntas específicas.
+    * Iniciar con preguntas que no dependen del contexto, para conocer el problema, la gente involucrada, etc.
+
+#### Según el tipo de preguntas
+
+* **Entrevista piramidal:** se empieza con preguntas cerradas y se termina con abiertas
+* **Entrevista embudo**: se empieza con preguntas abiertas y se termina con cerradas
+* **Diamante**: primero una piramidal y luego un embudo
+
+### Información obtenida
+
+* Opiniones
+* Objetivos (cosas a resolver)
+* Procedimientos informales
+* Sentimientos
+
+### Kendall y whitney (?????)
+
+## Planeación conjunta de requerimientos (JRP/JAD)
+
+* Es un proceso en el que se realizan reuniones de grupo altamente estructuradas con el propósito de analizar problemas y definir requerimientos.
+* Roles que participan:
+    * **Patrocinador**: responsable del proyecto que toma las decisiones finales. Tiene autoridad sobre los participantes.
+    * **Usuarios y gerentes**: los usuarios comunican los requerimientos y los gerentes los aprueban
+    * **Facilitador**: dirige las sesiones. Sirve como guía
+    * **Equipos de IT**: escuchan y toman nota de los requerimientos
+    * **Secretarios**: llevan el registro de la sesión y publican los resultados realizados
+* **Ventajas**
+    * Ahorra tiempo
+    * Involucra a los usuarios
+    * Desarrollos creativos
+* **Desventajas**
+    * Es difícil coordinar los horarios de todos
+    * Requiere de alto entrenamiento
+
+### Brainstorming
+
+* La lluvia de ideas es una técnica para generar ideas al alentar a los participantes para que ofrezcan tantas ideas como sea posible, en un corto tiempo, sin ningún análisis, hasta que se hayan agotado las ideas.
+* Principios en los que se basa:
+    * Mientras más ideas, mejor
+    * Suelen surgir mejores ideas en grupo que de manera individual
+    * Las buenas ideas se contagian
+    * A veces las mejores ideas aparecen tarde
+* Incluye a los usuarios
+* Sus fases son:
+    * Descubrir hechos
+    * Producir ideas
+    * Descubrir soluciones finales
+* Características
+    * Resuelve la falta de consenso entre usuarios
+    * Ayuda a entender el dominio del problema
+    * Encara la dificultad del usuario para transmitir
+    * Ayuda a entender al usuario y al analista
+
+# Especificación de requerimientos
+
+* Es el proceso de definir y documentar de manera clara las necesidades, funcionalidades y características que debe cumplir un sistema para satisfacer las expectativas del cliente.
+* Objetivos
+    * Definir casos de prueba
+    * Indicar a los diseñadores cómo va a ser el sistema
+    * Permitir que los desarrolladores comuniquen al cliente cómo va a ser el sistema
+* Propiedades de los requerimientos:
+    * **Necesario**: su omisión provoca una deficiencia
+    * **Conciso**: fácil de leer y entender
+    * **Completo**: no necesita ampliarse
+    * **Consistente**: no contradictorio con otro requisito
+    * **Verificable**: puede testearse a través de pruebas
+* Existe un documento que reúne todos los requerimientos (SRS)
+* Usuarios de una documentación de requerimientos:
+    * Clientes
+    * Administradores: realizan una cotización del sistema y su desarrollo
+    * Ingenieros del sistema: usan los requerimientos para ver qué sistema debe desarrollarse
+    * Ingenieros de prueba del sistema: usan los requerimientos para desarrollar los casos de prueba de validación
+    * Ingenieros de mantenimiento del sistema: usan los requerimientos para comprender el sistema y las relaciones entre sus componentes
+
+## Tipos de especificación
+
+### Estáticas en el tiempo
+
+* Se describe el sistema a través de las entidades u objetos, sus atributos y sus relaciones con otros. No describe cómo las relaciones cambian con el tiempo. 
+* Cuando el tiempo no es un factor mayor en la operación del sistema, es una descripción útil y adecuada.
+
+### Dinámicas
+
+* Se considera un sistema en función de los cambios que ocurren a lo largo del tiempo.
+* Se considera que el sistema está en un estado particular hasta que un estímulo lo obliga a cambiar su estado.
+* Ejemplos: Redes de Petri, DTE, tablas de decisión.
+
+  
