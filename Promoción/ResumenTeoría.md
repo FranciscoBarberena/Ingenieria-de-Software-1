@@ -492,3 +492,33 @@
 * **Modelado del comportamiento de la interfaz de usuario:** para aplicaciones con interfaces de usuario complejas, un DTE puede mostrar cómo la pantalla o un componente de la interfaz cambia en respuesta a las acciones del usuario.
 * **Sistemas con un número finito de estados:** cuando el componente de software puede estar en un número limitado de estados bien definidos (por ejemplo, una válvula que puede estar "abierta" o "cerrada").
 * **Diseño de algoritmos de control:** en el diseño de software para sistemas de control, donde el estado actual del sistema determina su próximo comportamiento.
+
+# Tablas de decisión
+
+* Son tablas formadas por condiciones y acciones.
+* Las condiciones son proposiciones atómicas que toman V o F. Hay N condiciones en la tabla
+* Las acciones son los posibles cursos de actividades a realizar según las condiciones dadas.
+* Una regla es una combinación entre unas condiciones y acciones. Hay 2^N reglas. Una regla podría decir: si X condiciones son verdaderas, realizar Y acciones.
+* Se deben eliminar situaciones inconsistentes. Si una condición es "es menor de 18 años" y otra es "es mayor a 65 años", sería una situación inconsistente que ambas condiciones sean verdaderas.
+* Toda regla debe tener al menos una acción. Si no la tiene, se agrega una acción del estilo "no hace nada"
+
+## Simplificaciones
+
+* Imaginemos 2 condiciones: `cond_A` y `cond_B`
+* Imaginemos 2 acciones: `acc_a` y `acc_B`
+* Si nuestra tabla nos dice:
+    * `cond_A` Verdadera y `cond_B` verdadera --->> se realizan `acc_a` y `acc_b`
+    * `cond_A` Falsa y `cond_B` verdadera --->> se realizan `acc_a` y `acc_b` (MISMO RESULTADO)
+    * Podemos inferir que el valor de la condición A no importa para determinar el curso de acción. Con solo saber que la condición B es verdadera, ya sabemos que se van a realizar las acciones A y B. Como el valor de A es irrelevante, se pone su valor como un guión, indicando que puede ser V o F.
+* Todas las reducciones se realizan de a pares.
+
+## Tipos de especificaciones
+
+* **Especificaciones completas:** aquellas que determinan acciones (una o varias) para todas las reglas posibles.
+* **Especificaciones redundantes:** aquellas que marcan, para reglas que determinan las mismas condiciones, acciones iguales.
+* **Especificaciones contradictorias:** aquellas que especifican, para reglas que determinan las mismas condiciones, acciones distintas.
+
+# Análisis estructurado
+
+
+
