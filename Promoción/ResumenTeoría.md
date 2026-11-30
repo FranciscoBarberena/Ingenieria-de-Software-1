@@ -498,9 +498,9 @@
 * Son tablas formadas por condiciones y acciones.
 * Las condiciones son proposiciones atómicas que toman V o F. Hay N condiciones en la tabla
 * Las acciones son los posibles cursos de actividades a realizar según las condiciones dadas.
-* Una regla es una combinación entre unas condiciones y acciones. Hay 2^N reglas. Una regla podría decir: si X condiciones son verdaderas, realizar Y acciones.
+* Una regla es una combinación entre unas condiciones y acciones. Hay 2^N reglas. Una regla podría decir: si **X** condiciones son verdaderas, realizar **Y** acciones.
 * Se deben eliminar situaciones inconsistentes. Si una condición es "es menor de 18 años" y otra es "es mayor a 65 años", sería una situación inconsistente que ambas condiciones sean verdaderas.
-* Toda regla debe tener al menos una acción. Si no la tiene, se agrega una acción del estilo "no hace nada"
+* Toda regla debe tener al menos una acción. Si no la tiene, se agrega una acción del estilo "no hace nada".
 
 ## Simplificaciones
 
@@ -520,5 +520,49 @@
 
 # Análisis estructurado
 
+* Usa un diagrama de flujo de datos (DFD), que hace énfasis en el procesamiento de datos conforme estos pasan por distintos procesos.
+* No incluye detalles sobre la implementación.
+* También llamado diagrama de burbujas.
 
+## Elementos del diagrama
 
+### Entidad externa 
+
+* Se representa con un rectángulo.
+* Representa un elemento del sistema u otro sistema que produce información para ser transformada por el software o recibe información producida por el software.
+
+### Proceso
+
+* Se representa con un círculo o burbuja.
+* Es una transformación que se le aplica a la información.
+
+### Flujo
+
+* Se representa con una flecha unidireccional.
+* Representa un flujo para uno o más elementos de datos (objetos de dato).
+* Unen los otros elementos.
+
+### Almacén de datos
+
+* Se representa con un rectángulo abierto del lado izquierdo y derecho.
+* Es un repositorio o lugar donde se almacenan datos en reposo dentro del sistema.
+
+## Diccionario de datos
+
+* Listado organizado sin ambigüedad de todos los datos pertinentes al sistema.
+* Un dato debe contener Tipo, Nombre y Descripción.
+
+### Características
+
+* Permite revisar consistencia.
+* Representa el contenido de la información.
+* Define el significado de los flujos y los almacenes.
+
+## Desarrollo del diagrama
+
+* Se redacta la lista de actividades (eventos) de la organización para identificar entidades, flujos, procesos y almacenes.
+* Se hace un diagrama de contexto, que muestra el sistema de la manera más amplia posible
+* Se realiza un diagrama de nivel 0, que amplía el diagrama de contexto. Mantiene sus entradas y salidas, pero agrega almacenes de datos, flujos y hasta 9 procesos
+* Se pueden realizar diagramas de N niveles, cada vez entrando más en detalle.
+    * Las entradas y salidas del proceso padre permanecen, sin embargo, pueden aparecer nuevos almacenes de datos y nuevos flujos.
+* Al entrar más en detalle, un proceso puede descomponerse en varias funcionalidades. A esto se le llama nivelación descendente. Es lo opuesto a la nivelación ascendente, que toma procesos que comparten algún criterio y los agrupa.
