@@ -566,3 +566,112 @@
 * Se pueden realizar diagramas de N niveles, cada vez entrando más en detalle.
     * Las entradas y salidas del proceso padre permanecen, sin embargo, pueden aparecer nuevos almacenes de datos y nuevos flujos.
 * Al entrar más en detalle, un proceso puede descomponerse en varias funcionalidades. A esto se le llama nivelación descendente. Es lo opuesto a la nivelación ascendente, que toma procesos que comparten algún criterio y los agrupa.
+
+# Modelos de procesos de software
+
+* Un proceso de software es un conjunto de actividades y resultados asociados que producen un producto de software.
+* Consiste en las siguientes etapas:
+    * Especificación
+    * Desarrollo
+    * Validación
+    * Evolución (mantenimiento)
+* Un modelo de proceso de software es un marco de referencia que contiene toda la información necesaria sobre cómo se hizo el software en cuestión. Esto incluye todas las etapas mencionadas previamente.
+* Los siguientes términos significan lo mismo: modelo de proceso, paradigma de software, ciclo de vida del software.
+
+## Características
+
+* Establece todas las actividades
+* Utiliza recursos, está sujeto a restricciones y genera productos intermedios y finales.
+* Puede estar compuesto por subprocesos.
+* Cada actividad tiene entradas y salidas definidas.
+* Las actividades se organizan en una secuencia.
+* Existen principios que orientan sobre las metas de cada actividad.
+* Las restricciones pueden aplicarse a una actividad, recurso o producto.
+
+## Modelos prescrptivos y descriptivos
+
+* Modelos prescriptivos: prescriben una manera en la que se debería realizar el proceso de software. Detallan todas las actividades relacionadas a la ingeniería de software (tareas, aseguramiento de calidad, mecanismos de control, etc), y cómo se relacionan todas estas entre sí
+* Modelos descriptivos: describen cómo se llevó a cabo realmente el proceso de software.
+* Idealmente, ambos procesos deberían ser iguales
+
+## Modelos tradicionales
+
+* Formados por un conjunto de fases o actividades en las que no se tiene en cuenta la naturaleza evolutiva del software.
+
+### Modelo en cascada
+
+* Las etapas mencionadas se representan como una cascada.
+* No se puede comenzar una etapa hasta no terminar su anterior.
+* Útil para diagramar lo que se necesita hacer, es fácil de explicar y entender.
+
+#### Dificultades
+
+* No existen resultados concretos hasta que todo esté terminado.
+* Las fallas más triviales se encuentran al comienzo del período de prueba y las más graves al final.
+* La eliminación de fallas suele ser extremadamente difícil durante las últimas etapas de prueba del sistema.
+* Deriva del mundo del hardware y presenta una visión de manufactura sobre el desarrollo de software.
+* La necesidad de pruebas aumenta exponencialmente durante las etapas finales.
+* "CONGELAR" una fase es poco realista.
+* Existen errores, cambios de parecer, cambios en el ambiente.
+    
+#### Variante con prototipos
+
+* En las primeras etapas, se realizan prototipos del análisis de requerimientos, diseño del sistema y diseño del programa, lo que permite retroceder entre estas etapas.
+
+### Modelo en V
+
+* Demuestra cómo se relacionan las actividades de prueba (lado derecho de la V) con las de análisis y diseño (lado izquierdo de la V).
+* La vinculación entre los lados derecho e izquierdo implica que, si se encuentran problemas durante la verificación y validación, entonces el lado izquierdo de la V puede ser ejecutado nuevamente para solucionar el problema. Esto soluciona el problema de congelación de fases del modelo en cascada.
+
+### Modelo basado en prototipos
+
+* Un prototipo es un producto parcialmente desarrollado que permite que clientes y desarrolladores examinen algunos aspectos del sistema propuesto, y decidan si éste es adecuado o correcto para el producto terminado.
+* Estos prototipos pueden ser evolutivos o descartables
+
+#### Prototipos evolutivos
+
+* Se construye rápidamente el sistema, o una de sus partes, para comprender y aclarar conceptos entre el desarrollador, cliente y usuario.
+
+#### Prototipos descartables
+
+* No tienen funcionalidad
+* Se utilizan herramientas de modelado, como por ejemplo los casos de uso, o incluso un PowerPoint.
+
+#### Requisitos para usar prototipos
+
+* Debe ser un sistema con el que se pueda experimentar.
+* Debe ser comparativamente barato (< 10%).
+* Debe desarrollarse rápidamente.
+* Énfasis en la interfaz de usuario.
+* Equipo de desarrollo reducido.
+* Herramientas y lenguajes adecuados.
+
+## Procesos evolutivos
+
+* Son modelos que se adaptan a la evolución que sufren los requisitos del sistema en función del tiempo. Solucionan uno de los principales problemas de los modelos tradicionales
+
+### Por fases
+
+* Se desarrolla el sistema de tal manera que puede ser entregado en piezas. Esto implica que existen dos sistemas funcionando en paralelo: el sistema operacional y el sistema en desarrollo.
+
+#### Incremental
+
+* Se entrega un subsistema de una funcionalidad, luego otro de otra funcionalidad, etc.
+
+#### Iterativo
+
+* Se entrega el sistema completo desde un principio, pero se le van agregando cosas en cada subsecuente entrega
+
+### En espiral (Bohem)
+
+* Es iterativo
+* Cada "vuelta" o ciclo de la espiral tiene la siguiente secuencia:
+    * Establecimiento de objetivos. Se identifican restricciones, se traza un plan de gestión, se identifican riesgos.
+    * Valoración y reducción de riesgo. Se analiza cada riesgo identificado y se determinan acciones.
+    * Desarrollo y validación. Se determina el modelo de desarrollo.
+    * Planeación. El proyecto se revisa y se toman decisiones para la siguiente fase.
+* Elimina errores y alternativas no atractivas al comienzo, para ahorrar tiempo.
+* Cada ciclo se completa con una revisión que incluye todo el ciclo anterior y el plan para el siguiente.
+* Permite iteraciones, vuelta atrás y finalizaciones rápidas.
+* Incorpora objetivos de calidad
+* El hecho de que incorpora gestión de riesgos es una de sus principales características.
