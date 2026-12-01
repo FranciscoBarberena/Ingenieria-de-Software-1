@@ -222,8 +222,6 @@
 * Procedimientos informales
 * Sentimientos
 
-### Kendall y whitney (?????)
-
 ## Planeación conjunta de requerimientos (JRP/JAD)
 
 * Es un proceso en el que se realizan reuniones de grupo altamente estructuradas con el propósito de analizar problemas y definir requerimientos.
@@ -675,3 +673,347 @@
 * Permite iteraciones, vuelta atrás y finalizaciones rápidas.
 * Incorpora objetivos de calidad
 * El hecho de que incorpora gestión de riesgos es una de sus principales características.
+
+## Procesos con modelos
+
+### Desarrollo de software basado en modelos (MDB)
+
+* Un modelo del sistema sirve como una representación de los requerimientos del mismo. Mejora la comunicación con el cliente y permite abstraer elementos del problema
+* El proceso se veía algo así como:
+    * Problema → modelo → desarrollo → implementación (se puede reutilizar código de otros proyectos)
+
+### Desarrollo de software dirigido por modelos (MDD)
+
+* El término "dirigido" indica que los modelos tienen mayor importancia en este proceso. Son tan importantes como el código
+* Implementa más herramientas de automatización
+* Usa un nivel de abstracción mayor
+* Todo desarrollo pasa por los modelos
+* El proceso se vería algo así como:
+    * Problema → modelo → desarrollo → implementación
+    * Con el importante factor de que se usan herramientas de automatización para pasar del modelo a la implementación
+
+#### Ciclo de vida
+
+* Requisitos (texto)
+* Análisis (texto)
+* Diseño (PIM)
+* Codificación (PSM)
+* Testeo (Código)
+* Emplazamiento (Código)
+
+#### PIM y PSM
+
+* El PIM es un modelo independiente de la plataforma (por ejemplo un diagrama de clases genérico), mientras que el PSM es un modelo específico de una plataforma (por ejemplo un diagrama de clases de Java).
+* Se denomina transformación al proceso de conversión de un modelo en otro modelo del mismo sistema. Cada transformación incluye (al menos):
+    * Un PIM
+    * Un Modelo de la Plataforma 
+    * Una Transformación 
+    * Un PSM
+
+#### Automatización
+
+* Tanto el pasaje del PIM al PSM como del PSM al código debería estar automatizado en cierta parte.
+
+#### Ventajas
+
+* Incremento en la productividad (modelos y transformaciones).
+* Posibilidad de demorar decisiones tecnológicas.
+* Consistencia (automatización).
+* Re-uso (de modelos y transformaciones).
+* Adaptación a los cambios tecnológicos.
+* Adaptación a los cambios de requisitos.  
+* Mejoras en la comunicación con los usuarios y la comunicación entre los desarrolladores (los modelos permanecen actualizados).
+* Captura de la experiencia (cambio de experto).
+* Los modelos son productos de larga duración (resisten cambios).
+
+# Metodologías ágiles
+
+* Una Metodología Ágil es aquella en la que “se da prioridad a las tareas que dan resultados directos y que reducen la burocracia tanto como sea posible”.
+
+## Valores
+
+* Respuesta al cambio
+* Individuos e interacciones. Enfatiza la importancia de la comunicación entre las personas en vez de procesos y herramientas.
+* Colaboración con el cliente. Se prefiere antes que contratos formales
+* Software operante. Prioriza la entrega de software que funcione sobre la documentación extensa.
+
+## Principios
+
+* Nuestra mayor prioridad es satisfacer al cliente a través de fáciles y continuas entregas de software valuable.
+* ͏Los cambios de requerimientos ͏son bienvenidos, aún tardíos, en el desarrollo. Porque ayudan al cliente
+* ͏Entregas frecuentes de software, desde un par de semanas a un par de meses, con el menor intervalo de tiempo posible entre una entrega y la siguiente.
+* ͏Usuarios y desarrolladores deben trabajar juntos durante todo el proyecto.
+* Construir proyectos alrededor de motivaciones individuales.
+* ͏El diálogo cara a cara es el método más eficiente y efectivo de intercambiar información entre el equipo de desarrolladores.
+* ͏El software que funciona es la medida clave de progreso.
+* Los procesos ágiles promueven un desarrollo sostenible. Los stakeholders, desarrolladores y usuarios deberían ser capaces de mantener un paso constante indefinidamente.
+* ͏Atención continua a la excelencia técnica y buen diseño incrementa la agilidad.
+* ͏Simplicidad (el arte de maximizar la cantidad de trabajo no dado) es esencial.
+* ͏Las mejores arquitecturas, requerimientos y diseños surgen de la propia organización de los equipos.
+* El equipo reflexiona en intervalos regulares sobre cómo volverse más efectivo, para adaptar su comportamiento
+
+## Desventajas
+
+* A veces se dificulta involucrar al cliente en el desarrollo
+* Priorizar los cambios se dificulta en equipos muy grandes
+* Mantener la simplicidad requiere de trabajo adicional
+* Es difícil implementar una metodología ágil en una organización que ya tiene definida otra manera de trabajar. Especialmente porque estas nuevas metodologías "informalizan" todo.
+* El documento de requerimientos es tan rígido como en las metodologías tradicionales, por lo que se complejiza reglamentarlo como contrato
+* La falta de documentación hace que sea más difícil de realizar mantenimiento, que es una gran parte del trabajo de un desarrollador
+
+## XP (eXtreme Programming)
+
+* Su acción consiste en llevar a todo el equipo reunido en la presencia de prácticas simples, con suficiente información para ver dónde están y para ajustar las prácticas a su situación particular.
+
+### Valores
+
+* Simplicidad (central)
+* Respeto
+* Coraje
+* Comunicación
+* Retroalimentación
+
+### Características
+
+* Desarrollo iterativo e incremental: pequeñas mejoras, unas tras otras.
+* Pruebas unitarias continuas, frecuentemente repetidas y automatizadas, incluyendo pruebas de regresión.
+* Programación en parejas.
+* Frecuente integración del equipo de programación con el cliente o usuario.
+    * El cliente está disponible todo el tiempo
+* Corrección de todos los errores antes de añadir nueva funcionalidad.
+* Refactorización del código.
+    * Se reestructura el código constantemente, eliminando duplicación y mejorando legibilidad.
+* Propiedad del código compartida.
+    * Cualquiera puede cambiar cualquier parte
+* Simplicidad en el código.
+* Semana de 40 horas como máximo
+* Hay estándares de codificación que el código debe cumplir
+* Integración continua
+    * Cada pieza de código es integrada en el sistema una vez que esté lista. El sistema puede llegar a ser integrado y construido varias veces en un día.
+    * Facilita la reutilización de código
+
+### Roles
+
+#### Programador
+
+* Responsable de decisiones técnicas
+* Responsable de construir el sistema
+* Sin distinción entre analistas, diseñadores o codificadores. Todos hacen todo
+
+#### Jefe de Proyecto (manager)
+
+* Organiza y guía las reuniones
+* Asegura condiciones adecuadas para el proyecto
+
+#### Cliente
+
+* Es parte del equipo
+* Determina qué construir y cuándo (requisitos)
+* Establece las pruebas funcionales
+
+#### Encargado de pruebas (tester)
+
+* Ayuda al cliente con las pruebas funcionales
+* Se asegura de que las pruebas funcionales se superan
+
+#### Entrenador (coach)
+
+* Responsable del proceso
+* Tiende a estar en un segundo plano a medida que el equipo madura
+
+#### Rastreador (tracker)
+
+* Conserva datos históricos
+* Observa sin molestar
+
+### Ciclo de vida
+
+* Exploración
+    * Cliente establece las HU y los desarrolladores se familiarizan con la tecnología
+* Planificación
+    * El cliente establece las prioridades de las HU
+    * Los desarrolladores estiman el esfuerzo
+    * Se planifica la primera entrega determinando un cronograma
+* Iteraciones
+    * Duran 3 semanas cada una, y consisten en el desarrollo en sí
+    * El cliente decide qué se hace en cada iteración
+* Producción
+    * Se hacen pruebas adicionales y revisiones de rendimiento antes de entregar al cliente
+    * Pueden aparecer nuevos requisitos
+* Mantenimiento
+* Muerte
+    * El cliente no realiza más HU (ya sea por decisión propia o de presupuesto)
+    * Se genera la documentación final del sistema y no se realizan más cambios en la arquitectura.
+
+## Scrum
+
+* Scrum se define como “una manera simple de manejar problemas complejos”, proporcionando un paradigma de trabajo que  soporta la innovación y permite que equipos auto-organizados entreguen resultados de alta calidad en tiempos cortos.
+* En Scrum se realizan entregas parciales y regulares del resultado final del proyecto, priorizadas por el beneficio que aportan al receptor del proyecto.
+* Se usa en proyectos caóticos, con requerimientos dinámicos y utilización de tecnología de punta
+
+### Principios
+
+* Eliminar el desperdicio.
+* Inyectar calidad al producto desde el inicio
+* Crear conocimiento con el desarrollo
+* Atrasar las decisiones lo máximo posible
+* Entregar rápido
+* Respetar a las personas
+* Optimizar todo el proceso
+
+### Roles
+
+* Product owner (propietario)
+    * Conoce y marca las prioridades del proyecto o producto.
+* Scrum master (jefe)
+    * Es la persona que asegura que se respete la metodología guiando las reuniones y ayudando al equipo ante cualquier problema que pueda aparecer. Su responsabilidad es, entre otras, la de hacer de paraguas ante las presiones externas.
+* El Scrum Team (Equipo)
+    * Son las personas responsables de implementar la funcionalidad o funcionalidades elegidas por el Product Owner.
+* Usuarios y clientes
+    * Son los beneficiarios finales del producto, y son quienes, viendo los progresos, pueden aportar ideas, sugerencias o necesidades.
+
+### Artefactos
+
+* Product backlog
+    * Lista maestra que contiene toda la funcionalidad deseada en el producto. Está ordenada por prioridad
+* Sprint backlog
+    * Lista que contiene toda la funcionalidad que el equipo se comprometió a desarrollar durante un Sprint determinado.
+* Burndown chart
+    * Muestra un acumulativo del trabajo hecho, día-a-día.
+
+### Proceso
+
+* Es iterativo e incremental
+* Durante los sprints, se solapan todas las fases del desarrollo
+* El ciclo es:
+    * Product backlog → sprint planning → sprint backlog → sprint (1-4 semanas de trabajo), cada día hay una reunión que visibiliza los avances (daily scrum) → finished work + retrospectiva
+
+## Kanban
+
+* Es una herramienta que se usa en las metodologías ágiles. No es una metodología en sí
+* En japonés, kanban significa tarjeta visual
+
+### Prácticas
+
+* Minimizar el trabajo en curso
+* Visibilizar el flujo de trabajo
+* Medir el tiempo promedio de entrega
+
+### Tableros kanban
+
+* Tienen 6 columnas, cada una con una HU. Cada columna representa el estado de la misma
+* Los 6 estados son:
+    * TO-DO
+    * Plan
+    * Develop
+    * Test
+    * Deploy
+    * Done
+* Cada columna tiene un cupo de capacidad. Por ejemplo, podría determinarse que solo puede haber 6 HU en develop al mismo tiempo. Así se cumple la práctica de minimizar el trabajo en curso
+
+# Calidad
+
+## Visión holística de la calidad
+
+### Calidad de sistemas de información
+
+* Calidad del software
+* Calidad de la información
+* Calidad de datos
+* Calidad del servicio (atención al cliente)
+* Calidad de la gestión (presupuesto, planificación, etc)
+* Calidad de la infraestructura (redes)
+
+### Calidad de la empresa
+
+* Calidad de los procesos de negocio soportados por SI
+
+## Calidad de software
+
+* Se divide en la calidad el proceso de desarrollo, y en la calidad del producto. Ambas son dependientes (sin un buen proceso de desarrollo es casi imposible  obtener un buen producto.).
+
+## Normas de calidad de procesos/servicios en general
+
+### ISO 9001
+
+* Determina los requisitos para establecer un sistema de gestión de calidad. Se pueden aplicar a cualquier organización, no necesariamente de software
+
+## Normas de calidad de procesos de desarrollo software
+
+### ISO/IEC 90003
+
+* Es una guía sobre cómo aplicar la ISO 9001 en procesos de software específicamente.
+
+### CMMI
+
+#### Escalonada
+
+* Es igual a su predecesor, CMM
+* Evalúa la madurez de los procesos
+* Tiene 5 niveles de madurez
+    * Ambiente no confiable
+    * Controles informales. Roles informales, reactivo
+    * Controles estandarizados. Roles formales, proactivo
+    * Controles monitoreados. Mediciones estandarizadas
+    * Controles optimizados. Enfoque en mejora de proceso
+
+#### Continua
+
+* Evalúa la capacidad de los procesos
+* Tiene 6 niveles de capacidad
+
+### ISO/IEC 12207
+
+* Define cómo debería ser un modelo de proceso de software para que sea de calidad
+
+### ISO/IEC 15504 (reemplazada por ISO 33000)
+
+* Es una norma internacional para establecer y mejorar la capacidad y madurez de los procesos.
+* Define qué se debe tener en cuenta para evaluar el modelo de proceso y concluir si es completo y con calidad
+
+## Normas de calidad de producto de software
+
+### ISO/IEC 25000
+
+* Evalúa la calidad de un producto de software. Está compuesta por distintos modelos:
+
+#### División de gestión de calidad
+
+* 2500n
+* Definen todos los términos comunes de las otras divisiones.
+
+#### División de modelos de calidad
+
+* 2501n
+* Modelo de calidad detallado, incluyendo características para calidad interna, externa y la calidad de datos.
+* La 25010 dice que la calidad de un producto de software incluye:
+    * Portabilidad
+    * Seguridad
+    * Facilidad de mantenimiento
+    * Compatibilidad
+    * Funcionalidad
+    * Confiabilidad
+    * Facilidad de uso
+    * Eficiencia
+
+#### División de medición de calidad
+
+* 2502n
+* Modelo de referencia de la medición de la calidad del producto, definiciones de medidas de calidad y guías practicas de uso.
+
+#### División de requisitos de calidad
+
+* 2503n
+* Ayuda a especificar los requisitos de calidad que pueden ser usados en el proceso de elicitación.
+
+#### División de evaluación de calidad
+
+* 2504n
+* Requisitos, recomendaciones y guías para la evaluación de producto.
+
+
+
+
+
+
+
