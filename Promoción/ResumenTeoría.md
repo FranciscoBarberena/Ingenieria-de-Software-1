@@ -120,8 +120,6 @@
     * Muestreo de la documentación, formularios y datos ya existentes: incluye cosas como el organigrama, la web actual, el sistema anterior, un documento con los planes a futuro, etc. 
     * Investigación y visitas al lugar: investigar el dominio y buscar soluciones a problemas similares en otra organización o en internet.
     * Observación del ambiente de trabajo. Las personas no deberían saber que están siendo observadas para que no cambien su comportamiento
-        * **Ventajas**: datos confiables, el analista puede ver exactamente lo que se hace, análisis de disposiciones físicas del lugar, económica
-        * **Desventajas**: la gente se siente incómoda siendo observada, algunas actividades pueden realizarse en horarios incómodos, las tareas pueden sufrir interrupciones. 
 * **Ventaja:** no invaden a las personas
 * **Desventaja:** al no interactuar con las personas, no se les puede sacar información. Por eso estos métodos no alcanzan por sí solos, y se deben combinar con métodos interactivos. 
 
