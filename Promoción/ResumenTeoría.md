@@ -158,13 +158,14 @@
     * **Abiertas**: dejan una caja en blanco de texto como posible respuesta. Ejemplo: *Describa los problemas que experimenta en la actualidad con los informes de las salidas*
     * **Cerradas**: limitan las posibles respuestas (preguntas de SI/NO o múltiple choice).
     * Comparación de tipos de preguntas:
-| ----------------------       | **Abiertas** | **Cerradas** |
-| ---------------------------- | ------------ | ------------ |
-| **Velocidad de conclusión**  | Lenta        | Rápida       |
-| **Naturaleza exploratoria**  | Alta         | Poca         |
-| **Amplitud y profundidad**   | Alta         | Poca         |
-| **Facilidad de preparación** | Fácil        | Difícil      |
-| **Facilidad de Análisis**    | Difícil      | Fácil        |
+|   |  **Abiertas** |  **Cerradas** |
+|---|---|---|
+|  **Velocidad de conclusión** |  Lenta |  Rápida |
+|  **Naturaleza exploratoria** |  Alta |  Poca |
+|  **Amplitud y profundidad** |  Alta |  Poca |
+|  **Facilidad de preparación** |  Fácil |  Difícil |
+|  **Facilidad de Análisis** |  Difícil |  Fácil |
+     
 * ¿Cuándo usar cuestionarios?
     * Las personas están dispersas geográficamente
     * Muchas personas involucradas 
