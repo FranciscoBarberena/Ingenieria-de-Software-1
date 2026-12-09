@@ -158,6 +158,7 @@
     * **Abiertas**: dejan una caja en blanco de texto como posible respuesta. Ejemplo: *Describa los problemas que experimenta en la actualidad con los informes de las salidas*
     * **Cerradas**: limitan las posibles respuestas (preguntas de SI/NO o múltiple choice).
     * Comparación de tipos de preguntas:
+  
 |   |  **Abiertas** |  **Cerradas** |
 |---|---|---|
 |  **Velocidad de conclusión** |  Lenta |  Rápida |
