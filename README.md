@@ -10,6 +10,7 @@
 ## [Prácticas](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Pr%C3%A1cticas)
 
 * [Práctica 1 - Elicitación de Requerimientos](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Pr%C3%A1cticas/Pr%C3%A1ctica%201%20-%20T%C3%A9cnicas%20de%20Elicitaci%C3%B3n%20de%20Requisitos)
+    * **Nota:** Este tema no se evalúa en la cursada regular. Supongo que en el examen final sí, pero no estoy seguro.
 * [Práctica 2 - Historias de Usuario](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Pr%C3%A1cticas/Pr%C3%A1ctica%202%20-%20Historias%20de%20Usuario)
 * [Práctica 3 - Redes de Petri](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Pr%C3%A1cticas/Pr%C3%A1ctica%203%20-%20Redes%20de%20Petri)
 * [Práctica 4 - Casos de Uso](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Pr%C3%A1cticas/Pr%C3%A1ctica%204%20-%20Casos%20de%20Uso)
