@@ -4,7 +4,7 @@
 
 * [Historias de usuario](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales/Historias%20de%20Usuario)
 * [Redes de Petri](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales/Redes%20de%20Petri)
-    * **IMPORTANTE**: Ver los casos de alternancia. Es un tema que toman en los parciales y no está en la práctica. [Acá hay más información](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/blob/main/Parciales/Redes%20de%20Petri/README.md).
+    * **IMPORTANTE**: Ver los casos de alternancia. Es un tema que toman en los parciales y no está en la práctica. [Acá hay más información.](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/blob/main/Parciales/Redes%20de%20Petri/README.md)
 * [Casos de Uso](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales/Casos%20de%20Uso)
 
 ## [Prácticas](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Pr%C3%A1cticas)
@@ -20,7 +20,7 @@
 
 ## Promoción
 
-* En la [carpeta de promoción]([Ingenieria-de-Software-1/Promoción at main · FranciscoBarberena/Ingenieria-de-Software-1](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Promoci%C3%B3n) está la siguiente información:
+* En la [carpeta de promoción](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Promoci%C3%B3n) está la siguiente información:
     * Resumen de la teoría.
     * Flashcards para estudiar (más información en el `README.md` del link).
 
