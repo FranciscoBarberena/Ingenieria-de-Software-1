@@ -20,5 +20,11 @@
 
 ## Promoción
 
-* [Resumen de la teoría](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/blob/main/Promoci%C3%B3n/ResumenTeor%C3%ADa.md)
-* [Flashcards para estudiar](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Promoci%C3%B3n) (más información en el `README.md` del link)
+* En la [carpeta de promoción]([Ingenieria-de-Software-1/Promoción at main · FranciscoBarberena/Ingenieria-de-Software-1](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Promoci%C3%B3n) está la siguiente información:
+    * Resumen de la teoría.
+    * Flashcards para estudiar (más información en el `README.md` del link).
+
+## Material
+
+* [Diapositivas de la teoría](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Diapositivas/Teor%C3%ADa)
+* [Diapositivas de la práctica](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Diapositivas/Pr%C3%A1ctica)
