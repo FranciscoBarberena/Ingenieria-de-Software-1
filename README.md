@@ -2,10 +2,12 @@
 
 ## [Parciales](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales)
 
+* **Aclaración:** yo solo subo los parciales de los cuales hice, o encontré, una resolución. Si necesitan más enunciados, vean [esta carpeta de drive](https://drive.google.com/drive/u/0/folders/1KqKTbVtczbfL66ZwOrqnkN302ywEIEBl) (no es mía). 
 * [Historias de usuario](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales/Historias%20de%20Usuario)
 * [Redes de Petri](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales/Redes%20de%20Petri)
     * **IMPORTANTE**: Ver los casos de alternancia. Es un tema que toman en los parciales y no está en la práctica. [Acá hay más información.](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/blob/main/Parciales/Redes%20de%20Petri/README.md)
 * [Casos de Uso](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales/Casos%20de%20Uso)
+* Diagrama de Transición de Estados
 
 ## [Prácticas](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Pr%C3%A1cticas)
 
