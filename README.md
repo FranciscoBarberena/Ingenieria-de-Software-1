@@ -7,7 +7,7 @@
 * [Redes de Petri](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales/Redes%20de%20Petri)
     * **IMPORTANTE**: Ver los casos de alternancia. Es un tema que toman en los parciales y no está en la práctica. [Acá hay más información.](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/blob/main/Parciales/Redes%20de%20Petri/README.md)
 * [Casos de Uso](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales/Casos%20de%20Uso)
-* Diagrama de Transición de Estados
+* [Diagrama de Transición de Estados](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Parciales/Diagrama%20de%20Transici%C3%B3n%20de%20Estados)
 
 ## [Prácticas](https://github.com/FranciscoBarberena/Ingenieria-de-Software-1/tree/main/Pr%C3%A1cticas)
 
